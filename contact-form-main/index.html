@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Form</title>
+    <link rel="icon" type="image/png" href="fav.png" />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        padding: 40px;
+      }
+
+      .contact-card {
+        width: 400px;
+        padding: 30px;
+        border-radius: 5px;
+        box-shadow: 0 4px 15px hsl(187, 24%, 22%);
+      }
+
+      h2 {
+        margin-bottom: 40px;
+        font-size: 20px;
+      }
+
+      .two-columns {
+        display: flex;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+      }
+
+      label {
+        font-size: 12px;
+        font-weight: bold;
+        display: block;
+        margin-bottom: 2px;
+        color: hsl(186, 15%, 59%);
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 5px;
+        font-size: 15px;
+        border: 1px solid hsl(186, 15%, 59%);
+        border-radius: 6px;
+        outline: none;
+      }
+
+      textarea {
+        resize: none;
+        padding: 4px;
+        width: 100%;
+      }
+
+      .box {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+        margin-bottom: 20px;
+      }
+
+      .radio-option {
+        border: 1px solid hsl(186, 15%, 59%);
+        padding: 3px 5px;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      input[type="checkbox"] {
+        width: auto;
+        margin-right: 8px;
+      }
+
+      .submit-btn {
+        width: 100%;
+        padding: 10px;
+        background: hsl(169, 83%, 27%);
+        color: hsl(148, 38%, 91%);
+        font-size: 13px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="contact-card">
+      <h2 style="color: hsl(187, 24%, 22%)">Contact Us</h2>
+
+      <div class="two-columns">
+        <div>
+          <label for="fname">First Name *</label>
+          <input type="text" id="fname" name="fname" required />
+        </div>
+
+        <div>
+          <label for="lname">Last Name *</label>
+          <input type="text" id="lname" name="lname" required /><br /><br />
+        </div>
+      </div>
+
+      <label for="email">Email Address *</label>
+      <input type="email" id="address" name="address" required /><br /><br />
+
+      <label>Query Type *</label>
+
+      <div class="box">
+        <label class="radio-option">
+          <input type="radio" name="query" required />
+          General Enquiry
+        </label>
+
+        <label class="radio-option">
+          <input type="radio" name="query" />
+          Support Request
+        </label>
+      </div>
+
+      <label>Message *</label>
+      <textarea rows="2" required></textarea>
+
+      <label style="margin-top: 15px">
+        <input type="checkbox" required />
+        I consent to being contacted by the team *<br /><br />
+      </label>
+
+      <button class="submit-btn">Submit</button>
+    </div>
+  </body>
+</html>
